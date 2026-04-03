@@ -37,7 +37,7 @@ func loadConfig() (Config, error) {
 	}
 
 	cfg.TelegramToken = "7960866796:AAGx0scTlx8-4XMgkyVlJmLWOrNv1WjMpqY"
-	cfg.DatabaseURL = "postgres://postgres:lavate@localhost:5432/postgres"
+	cfg.DatabaseURL = "postgres://postgres:lavate@postgres:5432/postgres"
 	if v := strings.TrimSpace(os.Getenv("HTTP_ADDR")); v != "" {
 		cfg.HTTPAddr = v
 	}
